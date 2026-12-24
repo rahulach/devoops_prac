@@ -1,0 +1,8 @@
+
+services:
+  quickcart:
+    build: .
+    container_name: quickcart-compose
+    ports:
+      - "8081:80"
+    restart: unless-stopped
